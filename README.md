@@ -6,17 +6,7 @@
 
 A DirectX 12 rendering engine with real-time ray tracing, meant for smooth and interactive scene editing, allowing great visuals and animation.
 
-<p align="center">
-  <img width="100%" alt="Preview - Forest" src="https://github.com/user-attachments/assets/c3c5a877-30f7-41e6-8a54-3119fc344a0e" />
-  <br>
-  <sub>Preview - Forest</sub>
-</p>
-
-<p align="center">
-  <img width="100%" alt="Preview - Tunnel" src="https://github.com/user-attachments/assets/43561d39-2538-4cab-b679-91f4ad7a159e" />
-  <br>
-  <sub>Preview - Tunnel</sub>
-</p>
+<img width="100%" alt="Preview" src="https://github.com/user-attachments/assets/5595eeba-ba6c-4e17-bbdf-28436412839c" />
 
 ## Features
 
@@ -52,7 +42,6 @@ A DirectX 12 rendering engine with real-time ray tracing, meant for smooth and i
 - Saving & loading scene from custom .descene format
 - Open .descene files directly with DenseEngine.exe
 - Model & model instance setup to avoid loading duplicate models
-- CPU data is released after upload
 
 #### Scripter
 - Used for animating scene components

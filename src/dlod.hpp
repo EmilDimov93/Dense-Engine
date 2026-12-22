@@ -68,7 +68,7 @@ namespace DE
         static constexpr float MIN_TARGET_FPS = 55.f;
         static constexpr float MAX_TARGET_FPS = 100.f;
 
-        static constexpr uint32_t MAX_SSAA = 32u;
+        static constexpr uint32_t MAX_SSAA = 16u;
         static constexpr uint32_t MAX_DOWNSCALE = 4u;
 
         static constexpr uint32_t MIN_LOD = 0u;

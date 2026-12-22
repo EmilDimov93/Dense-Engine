@@ -119,7 +119,7 @@ namespace DE
             ImGui::SameLine();
             ImGui::SetNextItemWidth(26.f);
             if (ImGui::InputScalar("SSAA", ImGuiDataType_U32, &clientState.ssaaSamples, nullptr, nullptr, "%ux"))
-                clientState.ssaaSamples = std::clamp(clientState.ssaaSamples, 1u, 32u);
+                clientState.ssaaSamples = std::clamp(clientState.ssaaSamples, 1u, 16u);
 
             ImGui::SameLine();
             ImGui::SetNextItemWidth(15.f);
